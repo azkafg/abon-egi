@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bona Family — Abon & Bawang Goreng</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- App CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand" href="#hero">Bona Family</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero" data-aos="fade-up">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-badge" data-aos="fade-up" data-aos-delay="0">
+        Homemade • Higienis • Halal
+      </div>
+      <h1 data-aos="fade-up" data-aos-delay="50">
+        Kriuk Gurih yang <span>Naikin Selera</span>
+      </h1>
+      <p data-aos="fade-up" data-aos-delay="150">
+        Abon & bawang goreng premium untuk pelengkap setiap momen makan keluarga.
+      </p>
+      <div class="hero-cta" data-aos="fade-up" data-aos-delay="250">
+        <a href="#produk" class="btn btn-primary">Lihat Produk</a>
+        <a href="https://wa.me/6281234567890?text=Halo%20Bona%20Family%2C%20saya%20ingin%20pesan%20produk."
+           target="_blank" class="btn btn-ghost">
+          <i class="fa-brands fa-whatsapp"></i> Order WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="section">
+    <div class="container narrow" data-aos="fade-up">
+      <h2 class="section-title">Tentang Kami</h2>
+      <p class="section-lead">
+        Bona Family menyajikan abon & bawang goreng dari bahan pilihan, renyah tidak berminyak,
+        dan rasa gurih yang bikin nagih.
+      </p>
+      <p>
+        Varian favorit keluarga: <strong>Abon Sapi Bawang</strong>,
+        <strong>Abon Ayam Bawang</strong>, dan <strong>Bawang Goreng Original</strong>.
+        Kami ada untuk melengkapi meja makan dan momen kebersamaanmu—dari sarapan simpel
+        sampai lauk tambahan saat acara keluarga.
+      </p>
+    </div>
+  </section>
+
+  <!-- Produk -->
+ <section id="produk" class="section">
+  <div class="container" data-aos="fade-up">
+    <h2 class="section-title">Produk Kami</h2>
+    <p class="section-lead center">
+      Pilih favoritmu, klik <strong>Detail</strong> untuk lihat deskripsi lengkap
+      dan langsung pesan via WhatsApp.
+    </p>
+
+    <div class="grid products">
+      <!-- Bawang Goreng -->
+      <article class="product-card"
+        data-product="bawang"
+        data-title="Bawang Goreng Bona Family"
+        data-img="images/Produk 3.png">
+        <div class="p-media">
+          <img src="images/Produk 3.png" alt="Bawang Goreng Bona Family" loading="lazy">
+        </div>
+        <div class="p-body">
+          <span class="p-chip">Best Seller</span>
+          <h3>Bawang Goreng Bona Family</h3>
+          <p>Bawang goreng renyah dengan potongan besar, cocok untuk semua menu.</p>
+          <button class="btn btn-light view-detail">Detail Produk</button>
+        </div>
+      </article>
+
+      <!-- Abon Sapi Bawang -->
+      <article class="product-card"
+        data-product="sapi"
+        data-title="Abon Sapi Bawang Bona Family"
+        data-img="images/Produk 2.png">
+        <div class="p-media">
+          <img src="images/Produk 2.png" alt="Abon Sapi Bawang Bona Family" loading="lazy">
+        </div>
+        <div class="p-body">
+          <span class="p-chip p-chip-alt">Favorit Keluarga</span>
+          <h3>Abon Sapi Bawang Bona Family</h3>
+          <p>Abon sapi gurih manis dengan bawang goreng tradisional.</p>
+          <button class="btn btn-light view-detail">Detail Produk</button>
+        </div>
+      </article>
+
+      <!-- Abon Ayam Bawang -->
+      <article class="product-card"
+        data-product="ayam"
+        data-title="Abon Ayam Bawang Bona Family"
+        data-img="images/Produk 4.png">
+        <div class="p-media">
+          <img src="images/Produk 4.png" alt="Abon Ayam Bawang Bona Family" loading="lazy">
+        </div>
+        <div class="p-body">
+          <h3>Abon Ayam Bawang Bona Family</h3>
+          <p>Abon ayam lembut dengan bawang goreng, pas untuk sarapan praktis.</p>
+          <button class="btn btn-light view-detail">Detail Produk</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Modal Produk -->
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="modal-close" id="modalClose" aria-label="Tutup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-media">
+        <img id="mImg" alt="Foto produk">
+      </div>
+      <div class="modal-body">
+        <h3 id="mTitle"></h3>
+        <p id="mDesc"></p>
+        <a id="mWA" target="_blank" class="btn btn-primary">
+          <i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimoni -->
+  <section id="testimoni" class="section">
+    <div class="container" data-aos="fade-up">
+      <h2 class="section-title">Testimoni Pelanggan</h2>
+
+      <!-- Swiper -->
+      <div class="swiper t-slider">
+        <div class="swiper-wrapper">
+
+          <!-- Slide 1 -->
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <img class="avatar" src="images/3.png" alt="Budi" loading="lazy">
+              <div class="stars" aria-label="Rating 5 dari 5">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>"Rasanya enak dan tahan lama, cocok buat stok di rumah. Keluarga saya suka sekali!"</p>
+              <span class="name">Budi — Jakarta</span>
+            </article>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <img class="avatar" src="images/2.png" alt="Siti" loading="lazy">
+              <div class="stars" aria-label="Rating 5 dari 5">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>"Jadi pelengkap favorit tiap masakan. Aromanya harum, teksturnya pas!"</p>
+              <span class="name">Siti — Bandung</span>
+            </article>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide">
+            <article class="testi-card">
+              <img class="avatar" src="images/4.png" alt="Wulan" loading="lazy">
+              <div class="stars" aria-label="Rating 5 dari 5">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>"Sarapan jadi praktis dan lezat. Pasti repeat order!"</p>
+              <span class="name">Wulan — Surabaya</span>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ / Cara Pesan -->
+  <section id="faq" class="section">
+    <div class="container narrow" data-aos="fade-up">
+      <h2 class="section-title">FAQ & Cara Pesan</h2>
+      <p class="section-lead center">
+        Beberapa pertanyaan yang sering ditanyakan pelanggan sebelum order Bona Family.
+      </p>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Bagaimana cara pesan produk Bona Family?</summary>
+          <div class="faq-body">
+            <ol>
+              <li>Pilih produk yang kamu suka di bagian <strong>Produk Kami</strong>.</li>
+              <li>Klik tombol <strong>Detail</strong> untuk memastikan varian yang diinginkan.</li>
+              <li>Di dalam pop-up produk, klik tombol <strong>Pesan via WhatsApp</strong>.</li>
+              <li>Chat otomatis akan terbuka dengan format pesan yang siap dikirim.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Apakah bisa COD atau hanya transfer?</summary>
+          <div class="faq-body">
+            <p>
+              Saat ini pembayaran utama menggunakan <strong>transfer bank / e-wallet</strong>.
+              Untuk opsi COD di area tertentu, kamu bisa chat admin via WhatsApp untuk info lebih lanjut.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Produk tahan berapa lama?</summary>
+          <div class="faq-body">
+            <p>
+              Dengan penyimpanan yang baik di tempat kering dan tertutup rapat,
+              abon & bawang goreng kami bisa tahan hingga <strong>beberapa minggu</strong>.
+              Cek juga informasi tanggal kedaluwarsa di kemasan ya.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Apakah produk sudah bersertifikat halal?</summary>
+          <div class="faq-body">
+            <p>
+              Bahan baku yang digunakan adalah bahan yang <strong>halal</strong> dan kami
+              mengutamakan kebersihan dalam proses produksi. Untuk info sertifikasi resmi
+              terbaru, kamu bisa tanyakan langsung ke admin via WhatsApp.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="section">
+    <div class="container" data-aos="fade-up">
+      <h2 class="section-title">Kontak & Sosial</h2>
+      <p class="section-lead center">
+        Tinggal klik ikon di bawah untuk chat / order langsung ke Bona Family.
+      </p>
+      <div class="contact-actions">
+        <a class="contact-btn wa" target="_blank"
+           href="https://wa.me/6281234567890?text=Halo%20Bona%20Family%2C%20saya%20ingin%20pesan%20produk.">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+
+        <a class="contact-btn ig" target="_blank" href="https://instagram.com/akun_kamu">
+          <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+
+        <a class="contact-btn tiktok" target="_blank" href="https://tiktok.com/@akun_kamu">
+          <i class="fa-brands fa-tiktok"></i> TikTok
+        </a>
+
+        <a class="contact-btn shop" target="_blank" href="https://s.shopee.co.id/4foYaVpviW?share_channel_code=1 ">
+          <i class="fa-solid fa-bag-shopping"></i> Shopee
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Bona Family</strong> — Abon & Bawang Goreng Premium.</p>
+      <p>© 2025 Bona Family. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Libs -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- App JS -->
+  <script src="script.js"></script>
+</body>
+</html>
